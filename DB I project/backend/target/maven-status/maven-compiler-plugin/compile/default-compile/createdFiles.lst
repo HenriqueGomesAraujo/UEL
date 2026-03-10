@@ -1,0 +1,5 @@
+br\com\seuapp\model\Questao.class
+br\com\seuapp\controller\QuestaoController.class
+br\com\seuapp\dao\QuestaoDAO.class
+br\com\seuapp\AvaliacaoApplication.class
+br\com\seuapp\config\ConnectionFactory.class

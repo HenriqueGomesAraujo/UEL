@@ -1,0 +1,230 @@
+.body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+}
+
+.nav-left {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-button {
+    background-color: white;
+    color: #007bff;
+    border: none;
+    padding: 8px 16px;
+    margin: 0;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.nav-button:hover {
+    background-color: #e6e6e6;
+}
+
+.logout-button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    margin-left: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.logout-button:hover {
+    background-color: #c82333;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 20px;
+}
+.html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.h2 {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+    color: #1f2937;
+}
+
+input, select, textarea, button {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    margin-bottom: 16px;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #4f46e5;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #4338ca;
+}
+
+.form-container,
+.avaliacao-container,
+.questao-form,
+.questoes-container,
+.grafico-container,
+.boletim-container,
+.corrigir-container,
+.disciplina-container,
+.login-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 24px;
+    margin: 40px auto;
+    max-width: 800px;
+}
+
+.botao, .botao-enviar, .botao-voltar, .btn-submit, .botao-salvar, .form-button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.2s ease-in-out;
+    white-space: nowrap;
+}
+
+.botao-enviar, .botao, .form-button, .botao-salvar {
+    background-color: #007bff;
+}
+
+.botao-enviar:hover, .botao:hover, .form-button:hover, .botao-salvar:hover {
+    background-color: #0056b3;
+}
+
+.botao-voltar, .botao-secundario {
+    background-color: #6c757d;
+}
+
+.botao-voltar:hover, .botao-secundario:hover {
+    background-color: #565e64;
+}
+
+.logout-button {
+    background-color: #dc3545;
+}
+
+.logout-button:hover {
+    background-color: #a71d2a;
+}
+
+.titulo, .form-title, .login-title, .painel-titulo, .avaliacao-titulo, .corrigir-titulo, .boletim-titulo, .avaliacao-list-title, .questoes-titulo {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 24px;
+    color: #1f2937;
+    text-align: center;
+}
+
+.subtitulo, .disciplina-nome {
+    font-size: 20px;
+    color: #34495e;
+    margin-bottom: 12px;
+}
+
+.user-info {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 500;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-input, .form-select, .form-textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.form-textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.lista-disciplinas, .questoes-lista, .avaliacoes-lista {
+    list-style: none;
+    padding: 0;
+}
+
+.item-disciplina, .avaliacao-card, .questao-item {
+    background-color: #f9f9f9;
+}
+
+.index-botoes {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.seletor-container {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.seletor-container label {
+    font-weight: bold;
+    margin-right: 0.5rem;
+}
+
+.seletor-container select {
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
